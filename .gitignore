@@ -1,0 +1,22 @@
+# Local builds and IDE state
+/build/
+.vs/
+*.obj
+*.res
+*.pdb
+*.exe
+.DS_Store
+DerivedData/
+xcuserdata/
+.build/
+
+# Per-machine settings and diagnostics (may contain monitor serial numbers)
+profile.bin
+profile.tmp
+layout.bin
+extended.json
+away.flag
+paused.flag
+*.log
+*.jsonl
+g9-mac-probe.*

@@ -1,0 +1,8 @@
+#define IDD_SETTINGS 201
+#define IDC_SHARED 2101
+#define IDC_KEEP 2102
+#define IDC_HOME 2103
+#define IDC_OTHER 2104
+#define IDC_LEARN_HOME 2105
+#define IDC_LEARN_OTHER 2106
+#define IDC_NOTE 2107
